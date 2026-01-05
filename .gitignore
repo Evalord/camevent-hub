@@ -1,0 +1,20 @@
+# Node
+node_modules/
+.env
+
+# Build
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+venv/
